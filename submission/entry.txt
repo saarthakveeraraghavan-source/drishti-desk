@@ -1,0 +1,24 @@
+Project name
+Drishti Desk
+
+Tagline
+A paper research desk for Indian equities that shows its evidence and changes its mind on the record.
+
+The problem it solves
+A first-time investor can encounter a company filing, a monetary-policy decision and an anonymous rumour in the same feed. Drishti Desk shows which of those inputs can influence an estimate, what the estimate means, and exactly how much it changed. Judges can add a new item themselves and inspect the result.
+
+How it works
+A market analyst learns from prior quarters. A filing analyst reads dated issuer evidence. A risk skeptic considers drawdown. A judge reconciles their signals into a testable probability of beating the iShares India 50 ETF over one reported quarter. Each source has a passage or observation locator. The verification step independently checks supported releases and assigns zero weight to unverified or instruction-like submissions. The portfolio enforces position, sector and stress-loss limits and can hold cash.
+
+Challenges we ran into
+Real stock data has publication lags and reuse conditions. We derived quarterly per-share marks from 13 public fund filings, adjusted two bonus issues, and showed the differences between stock marks and the ETF's total return. The desk labels unavailable live providers and dated fallbacks. Strict passage matching sometimes abstains on a genuine item. Its small historical sample limits confidence.
+
+Tech stack
+JavaScript ES modules, Node.js, Fetch API, Cloudflare-compatible Worker, HTML/CSS, Python standard library for the quarterly updater. Transparent nearest-neighbor forecasting with Bayesian smoothing and rule-based agents. OpenAI Codex assisted development, testing, research and documentation.
+
+Links
+Deployed app: https://drishti-desk-promptwaves.veeraraghava-5150.chatgpt.site
+GitHub: https://github.com/saarthakveeraraghavan-source/drishti-desk
+
+What to show
+Select HDFC Bank. Save the starting forecast. Run the RBI policy passage, then the rumour and poisoned document. Compare the receipts and open the original evidence. Show why the paper portfolio currently holds cash. Every output is educational.

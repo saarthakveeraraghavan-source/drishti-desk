@@ -1,0 +1,553 @@
+{
+  "asOf": "2026-09-30",
+  "frequency": "quarterly",
+  "dates": [
+    "2023-09-30",
+    "2023-12-31",
+    "2024-03-31",
+    "2024-06-30",
+    "2024-09-30",
+    "2024-12-31",
+    "2025-03-31",
+    "2025-06-30",
+    "2025-09-30",
+    "2025-12-31",
+    "2026-03-31",
+    "2026-06-30",
+    "2026-09-30"
+  ],
+  "series": {
+    "INFY": [
+      17.18531379,
+      18.51047984,
+      18.00814073,
+      18.76667288,
+      22.33674228,
+      21.9055313,
+      18.32354864,
+      18.68267348,
+      16.26447669,
+      18.00888267,
+      13.48784272,
+      10.60198098,
+      10.49436184
+    ],
+    "HDFCBANK": [
+      9.16994919,
+      10.23800978,
+      8.71880495,
+      10.09709563,
+      10.29716268,
+      10.3401539,
+      10.65810281,
+      11.67272886,
+      10.71669664,
+      11.04689188,
+      7.83304085,
+      8.4394569,
+      7.38703131
+    ],
+    "TCS": [
+      42.34218018,
+      45.54386662,
+      46.67194871,
+      46.7132279,
+      50.91847241,
+      47.72148589,
+      42.06655349,
+      40.38045959,
+      32.54930075,
+      35.72917816,
+      25.18065051,
+      21.49347228,
+      21.37152
+    ],
+    "RELIANCE": [
+      14.07732802,
+      15.51897259,
+      17.87908549,
+      18.74331256,
+      17.59147242,
+      14.16260206,
+      14.86731765,
+      17.50321467,
+      15.35980254,
+      17.49861506,
+      14.3815631,
+      13.69861244,
+      12.37657225
+    ],
+    "BENCHMARK": [
+      100.0,
+      108.9385754,
+      111.9370216,
+      118.77831579,
+      124.50153222,
+      113.31559916,
+      112.96927947,
+      120.76406626,
+      112.88124725,
+      118.3413655,
+      99.72684104,
+      104.73827214,
+      99.29573947
+    ]
+  },
+  "benchmark": {
+    "symbol": "INDY",
+    "name": "iShares India 50 ETF",
+    "unit": "USD total-return index, base 100",
+    "sourceUrl": "https://www.ishares.com/us/literature/summary-prospectus/sp-ishares-india-50-etf-3-31.pdf"
+  },
+  "source": {
+    "name": "iShares Trust via SEC EDGAR",
+    "url": "https://www.sec.gov/data-research/sec-markets-data/form-n-port-data-sets",
+    "description": "Quarter-end USD fund valuations per Indian share. N-PORT Part C gives shares and USD value. Part B.5 gives monthly ETF total returns. The comparison fund tracks the Nifty 50. Equity marks exclude cash dividends.",
+    "mirror": "https://huggingface.co/datasets/trader298/sec-nport",
+    "mirrorLicense": "CC0-1.0",
+    "units": "USD per share, back-adjusted for the listed 1-for-1 bonus issues."
+  },
+  "adjustments": {
+    "HDFCBANK": {
+      "recordDate": "2025-08-27",
+      "divisorForEarlierMarks": 2,
+      "sourceUrl": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/about-us/stakeholders-information/disclosures/other-stock-exchange-disclosure/18/28aug2025-se-disclosure-allotment.pdf"
+    },
+    "RELIANCE": {
+      "recordDate": "2024-10-28",
+      "divisorForEarlierMarks": 2,
+      "sourceUrl": "https://www.ril.com/sites/default/files/2024-10/SE_29102024.pdf"
+    }
+  },
+  "records": [
+    {
+      "accession": "0001752724-23-269725",
+      "period": "2023-09-30",
+      "filed": "2023-11-28",
+      "monthlyReturns": [
+        2.25,
+        -2.68,
+        1.34
+      ],
+      "holdings": {
+        "TCS": {
+          "shares": 656002.0,
+          "usd": 27776554.88,
+          "inrPerUsd": 83.04125
+        },
+        "INFY": {
+          "shares": 2285401.0,
+          "usd": 39275333.33,
+          "inrPerUsd": 83.04125
+        },
+        "HDFCBANK": {
+          "shares": 4804969.0,
+          "usd": 88122643.22,
+          "inrPerUsd": 83.04125
+        },
+        "RELIANCE": {
+          "shares": 2165989.0,
+          "usd": 60982675.26,
+          "inrPerUsd": 83.04125
+        }
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/1100663/000175272423269725/0001752724-23-269725-index.htm"
+    },
+    {
+      "accession": "0001752724-24-040743",
+      "period": "2023-12-31",
+      "filed": "2024-02-26",
+      "monthlyReturns": [
+        -2.55,
+        4.75,
+        6.72
+      ],
+      "holdings": {
+        "INFY": {
+          "shares": 2384336.0,
+          "usd": 44135203.47,
+          "inrPerUsd": 83.21375
+        },
+        "TCS": {
+          "shares": 676725.0,
+          "usd": 30820673.14,
+          "inrPerUsd": 83.21375
+        },
+        "RELIANCE": {
+          "shares": 2259732.0,
+          "usd": 70137437.95,
+          "inrPerUsd": 83.21375
+        },
+        "HDFCBANK": {
+          "shares": 5019729.0,
+          "usd": 102784069.21,
+          "inrPerUsd": 83.21375
+        }
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/1100663/000175272424040743/0001752724-24-040743-index.htm"
+    },
+    {
+      "accession": "0001752724-24-122854",
+      "period": "2024-03-31",
+      "filed": "2024-05-28",
+      "monthlyReturns": [
+        0.35,
+        1.08,
+        1.3
+      ],
+      "holdings": {
+        "RELIANCE": {
+          "shares": 2473777.0,
+          "usd": 88457740.93,
+          "inrPerUsd": 83.4025
+        },
+        "HDFCBANK": {
+          "shares": 5499641.0,
+          "usd": 95900594.3,
+          "inrPerUsd": 83.4025
+        },
+        "TCS": {
+          "shares": 740825.0,
+          "usd": 34575746.4,
+          "inrPerUsd": 83.4025
+        },
+        "INFY": {
+          "shares": 2610356.0,
+          "usd": 47007658.2,
+          "inrPerUsd": 83.4025
+        }
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/1100663/000175272424122854/0001752724-24-122854-index.htm"
+    },
+    {
+      "accession": "0001752724-24-190616",
+      "period": "2024-06-30",
+      "filed": "2024-08-26",
+      "monthlyReturns": [
+        0.26,
+        0.3,
+        5.52
+      ],
+      "holdings": {
+        "INFY": {
+          "shares": 2677744.0,
+          "usd": 50252345.71,
+          "inrPerUsd": 83.3875
+        },
+        "RELIANCE": {
+          "shares": 2507803.0,
+          "usd": 94009070.93,
+          "inrPerUsd": 83.3875
+        },
+        "HDFCBANK": {
+          "shares": 5587296.0,
+          "usd": 112830924.0,
+          "inrPerUsd": 83.3875
+        },
+        "TCS": {
+          "shares": 750999.0,
+          "usd": 35081587.44,
+          "inrPerUsd": 83.3875
+        }
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/1100663/000175272424190616/0001752724-24-190616-index.htm"
+    },
+    {
+      "accession": "0001752724-24-270222",
+      "period": "2024-09-30",
+      "filed": "2024-11-26",
+      "monthlyReturns": [
+        2.46,
+        0.78,
+        1.51
+      ],
+      "holdings": {
+        "TCS": {
+          "shares": 745867.0,
+          "usd": 37978408.26,
+          "inrPerUsd": 83.80125
+        },
+        "HDFCBANK": {
+          "shares": 5521190.0,
+          "usd": 113705183.23,
+          "inrPerUsd": 83.80125
+        },
+        "INFY": {
+          "shares": 2619595.0,
+          "usd": 58513218.39,
+          "inrPerUsd": 83.80125
+        },
+        "RELIANCE": {
+          "shares": 2468159.0,
+          "usd": 86837101.95,
+          "inrPerUsd": 83.80125
+        }
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/1100663/000175272424270222/0001752724-24-270222-index.htm"
+    },
+    {
+      "accession": "0001752724-25-037849",
+      "period": "2024-12-31",
+      "filed": "2025-02-25",
+      "monthlyReturns": [
+        -5.7,
+        -0.21,
+        -3.28
+      ],
+      "holdings": {
+        "HDFCBANK": {
+          "shares": 5582148.0,
+          "usd": 115440538.83,
+          "inrPerUsd": 85.61375
+        },
+        "TCS": {
+          "shares": 750728.0,
+          "usd": 35825855.66,
+          "inrPerUsd": 85.61375
+        },
+        "INFY": {
+          "shares": 2643509.0,
+          "usd": 57907469.13,
+          "inrPerUsd": 85.61375
+        },
+        "RELIANCE": {
+          "shares": 4981381.0,
+          "usd": 70549316.81,
+          "inrPerUsd": 85.61375
+        }
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/1100663/000175272425037849/0001752724-25-037849-index.htm"
+    },
+    {
+      "accession": "0001752724-25-125596",
+      "period": "2025-03-31",
+      "filed": "2025-05-28",
+      "monthlyReturns": [
+        -1.53,
+        -5.38,
+        7.0
+      ],
+      "holdings": {
+        "HDFCBANK": {
+          "shares": 3943452.0,
+          "usd": 84059433.65,
+          "inrPerUsd": 85.4725
+        },
+        "INFY": {
+          "shares": 1866088.0,
+          "usd": 34193354.23,
+          "inrPerUsd": 85.4725
+        },
+        "TCS": {
+          "shares": 529426.0,
+          "usd": 22271127.15,
+          "inrPerUsd": 85.4725
+        },
+        "RELIANCE": {
+          "shares": 3512170.0,
+          "usd": 52216547.04,
+          "inrPerUsd": 85.4725
+        }
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/1100663/000175272425125596/0001752724-25-125596-index.htm"
+    },
+    {
+      "accession": "0001752724-25-204544",
+      "period": "2025-06-30",
+      "filed": "2025-08-26",
+      "monthlyReturns": [
+        4.14,
+        0.47,
+        2.17
+      ],
+      "holdings": {
+        "RELIANCE": {
+          "shares": 3622022.0,
+          "usd": 63397028.6,
+          "inrPerUsd": 85.76
+        },
+        "HDFCBANK": {
+          "shares": 4076260.0,
+          "usd": 95162155.48,
+          "inrPerUsd": 85.76
+        },
+        "INFY": {
+          "shares": 1925678.0,
+          "usd": 35976813.31,
+          "inrPerUsd": 85.76
+        },
+        "TCS": {
+          "shares": 545989.0,
+          "usd": 22047286.75,
+          "inrPerUsd": 85.76
+        }
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/1100663/000175272425204544/0001752724-25-204544-index.htm"
+    },
+    {
+      "accession": "0001004726-25-002044",
+      "period": "2025-09-30",
+      "filed": "2025-11-25",
+      "monthlyReturns": [
+        -4.68,
+        -1.84,
+        -0.1
+      ],
+      "holdings": {
+        "TCS": {
+          "shares": 526080.0,
+          "usd": 17123536.14,
+          "inrPerUsd": 88.78875
+        },
+        "RELIANCE": {
+          "shares": 3487113.0,
+          "usd": 53561367.12,
+          "inrPerUsd": 88.78875
+        },
+        "HDFCBANK": {
+          "shares": 7867287.0,
+          "usd": 84311328.18,
+          "inrPerUsd": 88.78875
+        },
+        "INFY": {
+          "shares": 1855763.0,
+          "usd": 30183014.05,
+          "inrPerUsd": 88.78875
+        }
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/1100663/000100472625002044/0001004726-25-002044-index.htm"
+    },
+    {
+      "accession": "0001004726-26-000796",
+      "period": "2025-12-31",
+      "filed": "2026-02-23",
+      "monthlyReturns": [
+        4.17,
+        1.36,
+        -0.71
+      ],
+      "holdings": {
+        "HDFCBANK": {
+          "shares": 7396776.0,
+          "usd": 81711384.7,
+          "inrPerUsd": 89.8794
+        },
+        "INFY": {
+          "shares": 1693950.0,
+          "usd": 30506146.8,
+          "inrPerUsd": 89.8794
+        },
+        "RELIANCE": {
+          "shares": 3265223.0,
+          "usd": 57136880.36,
+          "inrPerUsd": 89.8794
+        },
+        "TCS": {
+          "shares": 493769.0,
+          "usd": 17641960.57,
+          "inrPerUsd": 89.8794
+        }
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/1100663/000100472626000796/0001004726-26-000796-index.htm"
+    },
+    {
+      "accession": "0001004726-26-003737",
+      "period": "2026-03-31",
+      "filed": "2026-05-22",
+      "monthlyReturns": [
+        -4.82,
+        0.52,
+        -11.92
+      ],
+      "holdings": {
+        "HDFCBANK": {
+          "shares": 7730224.0,
+          "usd": 60551160.34,
+          "inrPerUsd": 94.84875
+        },
+        "INFY": {
+          "shares": 1770922.0,
+          "usd": 23885917.4,
+          "inrPerUsd": 94.84875
+        },
+        "TCS": {
+          "shares": 515794.0,
+          "usd": 12988028.45,
+          "inrPerUsd": 94.84875
+        },
+        "RELIANCE": {
+          "shares": 3411598.0,
+          "usd": 49064111.9,
+          "inrPerUsd": 94.84875
+        }
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/1100663/000100472626003737/0001004726-26-003737-index.htm"
+    },
+    {
+      "accession": "0001004726-26-007020",
+      "period": "2026-06-30",
+      "filed": "2026-08-24",
+      "monthlyReturns": [
+        5.17,
+        -2.23,
+        2.14
+      ],
+      "holdings": {
+        "HDFCBANK": {
+          "shares": 7346034.0,
+          "usd": 61996537.3,
+          "inrPerUsd": 94.65875
+        },
+        "INFY": {
+          "shares": 1687197.0,
+          "usd": 17887630.51,
+          "inrPerUsd": 94.65875
+        },
+        "RELIANCE": {
+          "shares": 3249935.0,
+          "usd": 44519600.01,
+          "inrPerUsd": 94.65875
+        },
+        "TCS": {
+          "shares": 490159.0,
+          "usd": 10535218.88,
+          "inrPerUsd": 94.65875
+        }
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/1100663/000100472626007020/0001004726-26-007020-index.htm"
+    },
+    {
+      "accession": "0001004726-26-011096",
+      "url": "https://www.sec.gov/Archives/edgar/data/1100663/000100472626011096/0001004726-26-011096-index.htm",
+      "holdings": {
+        "INFY": {
+          "shares": 1608955,
+          "usd": 16884955.96,
+          "inrPerUsd": 95.8275
+        },
+        "HDFCBANK": {
+          "shares": 7023842,
+          "usd": 51885340.77,
+          "inrPerUsd": 95.8275
+        },
+        "TCS": {
+          "shares": 467915,
+          "usd": 10000054.78,
+          "inrPerUsd": 95.8275
+        },
+        "RELIANCE": {
+          "shares": 3079257,
+          "usd": 38110646.73,
+          "inrPerUsd": 95.8275
+        }
+      },
+      "monthlyReturns": [
+        1.01,
+        -0.45,
+        -5.72
+      ],
+      "period": "2026-09-30",
+      "filed": "2026-11-23"
+    }
+  ]
+}
